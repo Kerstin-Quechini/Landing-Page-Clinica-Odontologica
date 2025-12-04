@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #F5F3EE;
+    color: #2A2A2A;
+    margin: 0 80px 0 80px;
+}
+
+/* Aqui começa o header */
+
+header{
+    display: inline-flex;
+    padding: 24px 80px 48px 80px;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+}
+
+
+.menu ul{
+    display: flex;
+    gap: 36px;
+    list-style: none;
+}
+
+.menu a{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    font-family: "Inter";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%;
+    color: #1A4C5E;
+    text-align: center;
+}
+
+.btn-contato{
+    display: flex;
+    width: 200px;
+    padding: 6px 12px 6px 16px;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 24px;
+    border: 0.5px solid var(--Cores-Cinza-grafite, #2A2A2A);
+    list-style: none;
+    text-decoration: none;
+
+    color: var(--Cores-Cinza-grafite, #2A2A2A);
+    /* text/CTA */
+    font-family: "Inter";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%; 
+    letter-spacing: 0.09px;
+}
+
+/* Aqui termina o header  */
+
+
+/* Aqui começa o hero */
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.box{
+    height: 904px;
+    /* justify-content: space-between; */
+}
+
+.box h1{
+    color: var(--Cores-Azul-pretrleo, #1A4C5E);
+    font-family: "Playfair Display";
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 110%; /* 66px */
+    padding: 160px 0 48px 0;
+}
+
+.box .btn-contato{
+    margin-bottom: 72px;
+}
+
+.micro-titulo{
+    color: var(--Cores-Cinza-grafite, #2A2A2A);
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    padding-bottom: 6px;
+}
+
+.micro-texto{
+    align-self: stretch;
+    color: var(--Cores-Cinza-grafite, #2A2A2A);
+    font-family: Inter;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 200;
+    line-height: normal;
+    padding-bottom: 28px;
+}
